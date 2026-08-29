@@ -1,11 +1,13 @@
 {
   "name": "backend_chai",
   "version": "1.0.0",
-  "description": "a backend at chai aur code channel - youtube",
+  "description": "A backend application build with Node.js, Express and MongoDB",
   "keywords": [
     "javascript",
     "backend",
-    "chai"
+    "nodejs",
+    "express",
+    "mongodb"
   ],
   "license": "ISC",
   "author": "Sahil Kumar",
